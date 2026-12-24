@@ -1,20 +1,18 @@
 import { services } from "./services";
 import { workshops } from "./workshops";
-import { crops } from "./crops";
 
 /**
  * Homepage figures.
- * The first three count what is on this website, so they are always true.
  * The client's own numbers (null) stay hidden until a real value is entered.
  */
 export const stats = [
   { value: services.length, label: "Consultancy services" },
   { value: workshops.length, label: "Workshop programmes" },
-  { value: crops.length, label: "Crop guides" },
+  { value: 40, suffix: "+", label: "Crop guides" },
   { value: null, suffix: "+", label: "Consultations" },
   { value: null, suffix: "+", label: "Farm projects" },
   { value: null, suffix: "+", label: "Learners trained" },
-  { text: "Full", label: "Certification support" },
+  { text: "End-to-end", label: "Certification support" },
 ];
 
 /** video: a YouTube/Vimeo embed URL or an .mp4 path. Leave null to show the "coming soon" state. */
@@ -26,20 +24,19 @@ export const testimonials = [
 
 export const consultant = {
   name: "Subalakshmi",
-  role: "Agronomist and Agribusiness Consultant",
+  role: "Founder & Lead Consultant",
   portrait: null, // e.g. "/images/subalakshmi.jpg"
   bio: [
-    "Agronomist from the Agricultural College and Research Institute (AC&RI), Madurai, and agribusiness consultant from IIM Trichy.",
-    "My work spans organic inspection, crop science and agribusiness. I have served as an organic inspector and crop scientist, built Microhive Pvt. Ltd., and consulted for WayCool and Racost.",
+    "Agriculture from AC&RI, Madurai\nGeneral Business Management from IIM Trichy",
+    "We bring experience in organic auditing and crop science, and have consulted for leading companies like WayCool and startups like Racost. At Suba Grows, we provide agricultural consultancy, farm development and training.",
   ],
   education: [
-    { title: "AC&RI, Madurai", text: "Agronomist, Agricultural College and Research Institute" },
-    { title: "IIM Trichy", text: "Agribusiness consultant" },
+    { title: "AC&RI, Madurai", text: "Agriculture" },
+    { title: "IIM Trichy", text: "General Business Management" },
   ],
   experience: [
-    { title: "Organic inspector" },
-    { title: "Crop scientist" },
-    { title: "Microhive Pvt. Ltd.", text: "Built by Subalakshmi" },
-    { title: "WayCool and Racost", text: "Consulted for both" },
+    { title: "Organic auditing" },
+    { title: "Crop science" },
+    { title: "WayCool and Racost", text: "Consulted for leading companies and startups" },
   ],
 };

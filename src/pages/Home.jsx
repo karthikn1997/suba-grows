@@ -55,11 +55,13 @@ function Intro() {
         <Link to="/about" className="link mt-7 inline-block text-forest">Read our story</Link>
       </div>
       <Photo name="intro" reveal sizes="(min-width:768px) 36vw, 100vw" className="leaf aspect-[5/4] w-full sm:aspect-[3/2] md:col-span-5 md:aspect-[4/5] lg:col-span-4" imgClass="max-md:!object-[50%_22%]" />
-      <dl className="grid grid-cols-2 gap-x-4 gap-y-8 border-t border-forest/25 pt-8 md:col-span-12 md:grid-cols-[repeat(auto-fit,minmax(9rem,1fr))]">
+      <dl className="grid grid-cols-2 items-start gap-x-6 gap-y-8 border-t border-forest/25 pt-8 md:col-span-12 md:grid-cols-[1fr_1fr_1fr_1.5fr] lg:gap-x-10">
         {shown.map((s) => (
-          <div key={s.label} className="flex flex-col-reverse justify-end gap-2">
-            <dt className="font-semibold">{s.label}</dt>
-            <dd className="font-display text-[clamp(2.5rem,1.9rem+2.4vw,4.25rem)] leading-none text-forest">{s.text ?? <Count to={s.value} suffix={s.suffix} />}</dd>
+          <div key={s.label} className="flex flex-col-reverse items-start justify-end gap-2.5">
+            <dt className="text-sm font-semibold text-charcoal/90 sm:text-[0.95rem]">{s.label}</dt>
+            <dd className={`flex items-end font-display leading-none text-forest whitespace-nowrap md:min-h-[4.25rem] ${s.text ? "text-[clamp(1.9rem,1.45rem+1.8vw,3.35rem)]" : "text-[clamp(2.5rem,1.9rem+2.4vw,4.25rem)]"}`}>
+              {s.text ?? <Count to={s.value} suffix={s.suffix} />}
+            </dd>
           </div>
         ))}
       </dl>
@@ -223,7 +225,7 @@ function WorkshopList() {
 }
 
 function Agronomist() {
-  const marks = ["AC&RI, Madurai", "IIM Trichy", "Organic inspector", "Crop scientist", "Microhive Pvt. Ltd.", "WayCool and Racost"];
+  const marks = ["AC&RI, Madurai", "IIM Trichy", "Organic auditing", "Crop science", "WayCool", "Racost"];
   return (
     <section className="sec overflow-hidden bg-cream">
       <div className="wrap grid gap-6 md:grid-cols-12">
@@ -232,7 +234,8 @@ function Agronomist() {
           <p className="mt-2 font-semibold text-botanical">{consultant.role}</p>
         </div>
         <div className="md:col-span-7 lg:col-span-6 lg:col-start-7">
-          <p className="lead">{consultant.bio[0]}</p>
+          <p className="lead whitespace-pre-line font-medium text-forest">{consultant.bio[0]}</p>
+          <p className="mt-3 text-charcoal/85">{consultant.bio[1]}</p>
           <Link to="/about#consultant" className="link mt-6 inline-block text-forest">See the full profile</Link>
         </div>
       </div>
