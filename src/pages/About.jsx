@@ -163,12 +163,9 @@ export default function About() {
           <div className="grid gap-14 lg:grid-cols-12 lg:gap-16">
             {/* Sticky Left Identity Rail */}
             <div className="lg:sticky lg:top-28 lg:col-span-5 lg:self-start">
-              <p className="text-xs font-bold uppercase tracking-[0.24em] text-sage">
-                Founder &amp; Lead Consultant
-              </p>
               <Lines
                 lines={[consultant.name]}
-                className="d1 mt-4 !text-[clamp(3.1rem,2.2rem+4.6vw,5.5rem)] !leading-[0.94] text-cream"
+                className="d1 !text-[clamp(3.1rem,2.2rem+4.6vw,5.5rem)] !leading-[0.94] text-cream"
               />
               <p className="mt-4 font-display text-xl leading-snug text-sage sm:text-2xl">
                 {consultant.role}
@@ -196,71 +193,15 @@ export default function About() {
             </div>
 
             {/* Right Editorial Column */}
-            <div className="space-y-16 lg:col-span-7">
+            <div className="lg:col-span-7 lg:self-center">
               {/* Lead Bio Statement */}
               <div className="space-y-6">
-                <p className="font-display text-[clamp(1.65rem,1.35rem+1.35vw,2.5rem)] leading-[1.24] text-cream">
+                <p className="whitespace-pre-line font-display text-[clamp(1.65rem,1.35rem+1.35vw,2.5rem)] leading-[1.24] text-cream">
                   {consultant.bio[0]}
                 </p>
                 <p className="lead max-w-[58ch] text-sage/90">
                   {consultant.bio[1]}
                 </p>
-              </div>
-
-              {/* Education Ledger */}
-              <div>
-                <div className="mb-5 flex items-center justify-between gap-4">
-                  <h3 className="text-xs font-bold uppercase tracking-[0.22em] text-sage">
-                    Education
-                  </h3>
-                  <span className="h-px flex-1 bg-cream/20" aria-hidden="true" />
-                </div>
-                <ul className="border-b border-cream/20">
-                  {consultant.education.map((r, i) => (
-                    <li
-                      key={r.title}
-                      className="grid grid-cols-[2.5rem_1fr] items-baseline gap-x-4 gap-y-1 border-t border-cream/20 py-6 sm:grid-cols-[3.5rem_1.1fr_1fr]"
-                    >
-                      <span className="font-display text-lg text-sage/75">0{i + 1}</span>
-                      <p className="font-display text-2xl leading-snug text-cream sm:text-[1.65rem]">
-                        {r.title}
-                      </p>
-                      {r.text && (
-                        <p className="col-start-2 text-sm leading-relaxed text-cream/75 sm:col-start-auto sm:text-right sm:text-[0.95rem]">
-                          {r.text}
-                        </p>
-                      )}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-
-              {/* Experience Ledger */}
-              <div>
-                <div className="mb-5 flex items-center justify-between gap-4">
-                  <h3 className="text-xs font-bold uppercase tracking-[0.22em] text-sage">
-                    Track Record &amp; Experience
-                  </h3>
-                  <span className="h-px flex-1 bg-cream/20" aria-hidden="true" />
-                </div>
-                <ul className="border-b border-cream/20">
-                  {consultant.experience.map((r, i) => (
-                    <li
-                      key={r.title}
-                      className="group grid grid-cols-[2.5rem_1fr] items-baseline gap-x-4 gap-y-1 border-t border-cream/20 px-2 py-5 transition-colors duration-300 hover:bg-cream/[0.04] sm:grid-cols-[3.5rem_1.2fr_1fr] sm:px-3"
-                    >
-                      <span className="text-xs font-bold tracking-[0.16em] text-sage/70">
-                        0{i + 1}
-                      </span>
-                      <p className="font-display text-xl leading-snug text-cream transition-transform duration-300 ease-grow group-hover:translate-x-1.5 sm:text-2xl">
-                        {r.title}
-                      </p>
-                      <p className="col-start-2 text-sm text-sage/85 sm:col-start-auto sm:text-right">
-                        {r.text ?? "Experience"}
-                      </p>
-                    </li>
-                  ))}
-                </ul>
               </div>
             </div>
           </div>
