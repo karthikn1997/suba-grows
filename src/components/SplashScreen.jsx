@@ -143,6 +143,24 @@ export default function SplashScreen({ onDone }) {
           </span>
         </motion.div>
       </div>
+
+      {/* Powered by Infovo Technologies */}
+      <motion.p
+        className="absolute inset-x-0 bottom-7 text-center text-[0.75rem] font-medium tracking-[0.04em] text-forest/65 sm:bottom-9 sm:text-[0.8125rem]"
+        initial={{ opacity: 0, y: 8 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.65, delay: 0.65, ease }}
+      >
+        Powered by{" "}
+        <a
+          href="https://infovo.in/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="font-semibold text-forest underline-offset-4 transition-colors hover:text-botanical hover:underline"
+        >
+          Infovo Technologies
+        </a>
+      </motion.p>
     </motion.div>
   );
 }
