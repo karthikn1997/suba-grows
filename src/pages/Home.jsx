@@ -315,12 +315,12 @@ function FinalCta() {
   );
 }
 
-export default function Home() {
+export default function Home({ ready = true }) {
   usePageMeta("Suba Grows | Agricultural Consultancy, Farm Development & Training", "End-to-end agricultural consultancy for sustainable, profitable and modern farming. Hydroponics, integrated farming, organic certification, landscaping and project reports.");
   return (
     <main id="main">
       <Hero /><Intro /><CoreAreas /><Why /><Expertise /><ConsultBand /><WorkshopList /><Agronomist /><Films /><Journal /><FinalCta />
-      <EnquiryModal delayMs={1500} />
+      <EnquiryModal delayMs={1500} active={ready} />
     </main>
   );
 }

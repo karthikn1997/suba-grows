@@ -8,29 +8,29 @@ const ease = [0.22, 0.8, 0.24, 1];
 
 const initialForm = { name: "", phone: "", service: "", location: "", message: "" };
 
-export default function EnquiryModal({ delayMs = 1500 }) {
+export default function EnquiryModal({ delayMs = 1500, active = true }) {
   const [open, setOpen] = useState(false);
   const [form, setForm] = useState(initialForm);
   const [errors, setErrors] = useState({});
   const [sentLink, setSentLink] = useState(null);
 
   useEffect(() => {
+    if (!active) return;
     const timer = window.setTimeout(() => {
       setOpen(true);
     }, delayMs);
     return () => window.clearTimeout(timer);
-  }, [delayMs]);
+  }, [delayMs, active]);
 
   useEffect(() => {
     if (!open) return;
-    const prevOverflow = document.body.style.overflow;
     document.body.style.overflow = "hidden";
     const onKey = (e) => {
       if (e.key === "Escape") setOpen(false);
     };
     window.addEventListener("keydown", onKey);
     return () => {
-      document.body.style.overflow = prevOverflow;
+      document.body.style.overflow = "";
       window.removeEventListener("keydown", onKey);
     };
   }, [open]);

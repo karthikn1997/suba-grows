@@ -41,7 +41,21 @@ export default function Footer() {
       <p aria-hidden="true" className="wrap pb-3 select-none whitespace-nowrap font-display text-[clamp(3.25rem,9vw,8.5rem)] leading-[1.02] text-botanical md:pb-5">Suba Grows</p>
       <div className="relative bg-forest">
         <div className="wrap flex flex-wrap items-center justify-between gap-x-6 gap-y-1 border-t border-cream/15 py-3 text-[0.8125rem] md:py-4 md:text-[0.875rem]">
-          <p>Suba Grows</p>
+          <p className="flex flex-wrap items-center gap-x-2">
+            <span>Suba Grows</span>
+            <span aria-hidden="true" className="text-cream/40">&bull;</span>
+            <span>
+              Powered by{" "}
+              <a
+                href="https://infovo.in/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold text-cream underline-offset-4 transition-colors hover:text-sage hover:underline"
+              >
+                Infovo Technologies
+              </a>
+            </span>
+          </p>
           <ul className="flex flex-wrap gap-x-4 md:gap-x-5">{legal.map(([label, to]) => <li key={to}><Link className={linkCls} to={to}>{label}</Link></li>)}</ul>
         </div>
       </div>

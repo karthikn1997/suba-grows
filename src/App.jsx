@@ -1,10 +1,11 @@
-import { Suspense, lazy, useEffect } from "react";
+import { Suspense, lazy, useCallback, useEffect, useState } from "react";
 import { Route, Routes, useLocation } from "react-router-dom";
 import { AnimatePresence, MotionConfig } from "framer-motion";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
 import FloatingWhatsApp from "./components/FloatingWhatsApp";
 import PageTransition from "./components/PageTransition";
+import SplashScreen from "./components/SplashScreen";
 import Home from "./pages/Home";
 
 const About = lazy(() => import("./pages/About"));
@@ -26,19 +27,24 @@ const scrollTop = () => window.scrollTo({ top: 0, behavior: "instant" });
 
 export default function App() {
   const location = useLocation();
+  const [showSplash, setShowSplash] = useState(true);
+  const handleSplashDone = useCallback(() => setShowSplash(false), []);
 
   // Browsers restore the old scroll position on reload; page changes here always start at the top.
   useEffect(() => { window.history.scrollRestoration = "manual"; }, []);
 
   return (
     <MotionConfig reducedMotion="user">
+      <AnimatePresence>
+        {showSplash && <SplashScreen key="splash" onDone={handleSplashDone} />}
+      </AnimatePresence>
       <a href="#main" className="btn btn-forest fixed left-4 top-3 z-[100] -translate-y-24 focus:translate-y-0">Skip to content</a>
       <Header />
       <AnimatePresence mode="wait" initial={false} onExitComplete={scrollTop}>
         <PageTransition key={location.pathname}>
           <Suspense fallback={<div className="min-h-screen" role="status" aria-label="Loading page" />}>
             <Routes location={location}>
-              <Route path="/" element={<Home />} />
+              <Route path="/" element={<Home ready={!showSplash} />} />
               <Route path="/about" element={<About />} />
               <Route path="/consultancy" element={<Consultancy />} />
               <Route path="/book" element={<Booking />} />
