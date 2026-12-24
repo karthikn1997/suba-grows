@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 
-export const SITE_URL = "https://subagrows.com";
-const DEFAULT_IMAGE = `${SITE_URL}/images/aboutLead-1280.webp`;
+export const SITE_URL = "https://suba-grows.vercel.app";
+const DEFAULT_IMAGE = `${SITE_URL}/images/og-preview.jpg`;
 
 /**
  * Sets document title, meta description, Open Graph, Twitter Card,
