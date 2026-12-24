@@ -1,0 +1,524 @@
+{
+ "hero": {
+  "alt": "Farmer sowing seed by hand in a flooded paddy field",
+  "w": 3400,
+  "h": 1110,
+  "widths": [],
+  "focus": "50% 50%",
+  "by": "Wilsan U",
+  "source": "Unsplash",
+  "url": "https://unsplash.com/photos/bcatba86waw"
+ },
+ "intro": {
+  "alt": "Farmer broadcasting seed by hand across a flooded paddy field lined with palms",
+  "w": 1180,
+  "h": 1219,
+  "widths": [
+   640,
+   1180
+  ],
+  "focus": "50% 50%",
+  "by": "Wilsan U",
+  "source": "Unsplash",
+  "url": "https://unsplash.com/photos/bcatba86waw"
+ },
+ "hydroponics": {
+  "alt": "Young lettuce growing in white hydroponic channels",
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   640,
+   1280,
+   1920
+  ],
+  "focus": "50% 50%",
+  "by": "Jatuphon Buraphon",
+  "source": "Pexels",
+  "url": "https://www.pexels.com/photo/348689/"
+ },
+ "integrated": {
+  "alt": "Goat grazing in tall green grass",
+  "w": 1280,
+  "h": 1380,
+  "widths": [
+   640,
+   1280
+  ],
+  "focus": "40% 50%",
+  "by": "Carolien Van Oijen",
+  "source": "Unsplash",
+  "url": "https://unsplash.com/photos/rndWvXPYhsY"
+ },
+ "traditional": {
+  "alt": "Farmers preparing a paddy field with a tractor and bullocks, coconut palms behind",
+  "w": 2560,
+  "h": 1879,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ],
+  "focus": "60% 60%",
+  "by": "Rajesh Ram",
+  "source": "Unsplash",
+  "url": "https://unsplash.com/photos/HOOKgN_zIY8"
+ },
+ "organic": {
+  "alt": "Hands holding dark soil full of earthworms",
+  "w": 1125,
+  "h": 750,
+  "widths": [
+   640,
+   1125
+  ],
+  "focus": "50% 50%",
+  "by": "Photo 3696170",
+  "source": "Pexels",
+  "url": "https://www.pexels.com/photo/3696170/"
+ },
+ "landscaping": {
+  "alt": "Stone path winding through a planted garden",
+  "w": 1920,
+  "h": 1440,
+  "widths": [
+   640,
+   1280,
+   1920
+  ],
+  "focus": "60% 50%",
+  "by": "Aniston Grace",
+  "source": "Unsplash",
+  "url": "https://unsplash.com/photos/L3hyEbDk194"
+ },
+ "planning": {
+  "alt": "Crop rows seen from directly above, half green and half harvested",
+  "w": 1229,
+  "h": 750,
+  "widths": [
+   640,
+   1229
+  ],
+  "focus": "50% 50%",
+  "by": "Photo 8056309",
+  "source": "Pexels",
+  "url": "https://www.pexels.com/photo/8056309/"
+ },
+ "consult": {
+  "alt": "Low sun over a dark field of leafy crops",
+  "w": 2560,
+  "h": 1707,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ],
+  "focus": "50% 60%",
+  "by": "Nc Farm Bureau Mark",
+  "source": "Pexels",
+  "url": "https://www.pexels.com/photo/2257524/"
+ },
+ "closing": {
+  "alt": "Sun rising over a green paddy field with palms on the horizon",
+  "w": 1920,
+  "h": 1082,
+  "widths": [
+   640,
+   1280,
+   1920
+  ],
+  "focus": "50% 60%",
+  "by": "Fauzan Saari",
+  "source": "Unsplash",
+  "url": "https://unsplash.com/photos/pZXg_ObLOM4"
+ },
+ "aboutLead": {
+  "alt": "Path between two rows of young crop plants in low sun",
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   640,
+   1280,
+   1920
+  ],
+  "focus": "50% 50%",
+  "by": "Reba Spike",
+  "source": "Unsplash",
+  "url": "https://unsplash.com/photos/elcVuEs24Bc"
+ },
+ "aboutHands": {
+  "alt": "Open hand holding harvested grain",
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   640,
+   1280,
+   1600
+  ],
+  "focus": "50% 50%",
+  "by": "Photo 226621",
+  "source": "Pexels",
+  "url": "https://www.pexels.com/photo/226621/"
+ },
+ "serviceHydro": {
+  "alt": "Hydroponic channels of salad greens under a glass roof",
+  "w": 1920,
+  "h": 1080,
+  "widths": [
+   640,
+   1280,
+   1920
+  ],
+  "focus": "40% 50%",
+  "by": "Harits Mustya Pratama",
+  "source": "Unsplash",
+  "url": null
+ },
+ "integratedTwo": {
+  "alt": "Free-ranging chicks on a farm",
+  "w": 1280,
+  "h": 1707,
+  "widths": [
+   640,
+   1280
+  ],
+  "focus": "50% 60%",
+  "by": "Umar S",
+  "source": "Pexels",
+  "url": "https://www.pexels.com/photo/812619232/"
+ },
+ "booking": {
+  "alt": "Green crop rows in warm side light",
+  "w": 1600,
+  "h": 1078,
+  "widths": [
+   640,
+   1280,
+   1600
+  ],
+  "focus": "50% 60%",
+  "by": "Tom Fisk",
+  "source": "Pexels",
+  "url": "https://www.pexels.com/photo/5672690/"
+ },
+ "wsHydroponics": {
+  "alt": "Leafy greens in a shade house with a grower at work",
+  "w": 1920,
+  "h": 1440,
+  "widths": [
+   640,
+   1280,
+   1920
+  ],
+  "focus": "50% 50%",
+  "by": "Soo Ann Woon",
+  "source": "Pexels",
+  "url": "https://www.pexels.com/photo/3265437/"
+ },
+ "wsCoconut": {
+  "alt": "Coconut palms standing beside paddy plots",
+  "w": 1920,
+  "h": 1279,
+  "widths": [
+   640,
+   1280,
+   1920
+  ],
+  "focus": "50% 50%",
+  "by": "Tomfisk",
+  "source": "Pexels",
+  "url": "https://www.pexels.com/photo/4712722/"
+ },
+ "wsIntegrated": {
+  "alt": "Farm worker carrying rice seedlings beside a pond",
+  "w": 1920,
+  "h": 1281,
+  "widths": [
+   640,
+   1280,
+   1920
+  ],
+  "focus": "50% 50%",
+  "by": "Pixabay",
+  "source": "Pexels",
+  "url": "https://www.pexels.com/photo/247597/"
+ },
+ "wsOrganic": {
+  "alt": "Workers carrying a harvested crate through a green field",
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   640,
+   1280,
+   1920
+  ],
+  "focus": "55% 50%",
+  "by": "Tim Mossholder",
+  "source": "Unsplash",
+  "url": "https://unsplash.com/photos/xDwEa2kaeJA"
+ },
+ "wsMicrogreens": {
+  "alt": "Seedlings sprouting in a tray",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   640,
+   1280,
+   1600
+  ],
+  "focus": "50% 50%",
+  "by": "Photo 113335",
+  "source": "Pexels",
+  "url": "https://www.pexels.com/photo/113335/"
+ },
+ "wsPolyhouse": {
+  "alt": "Young plants covering the floor of a large polyhouse",
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   640,
+   1280,
+   1920
+  ],
+  "focus": "50% 60%",
+  "by": "Mark Stebnicki",
+  "source": "Pexels",
+  "url": "https://www.pexels.com/photo/2886937/"
+ },
+ "artPolyhouse": {
+  "alt": "Vines trained upward inside a tall glasshouse",
+  "w": 2560,
+  "h": 1710,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ],
+  "focus": "50% 60%",
+  "by": "Erwan Hesry",
+  "source": "Unsplash",
+  "url": "https://unsplash.com/photos/1q75BReKpms"
+ },
+ "artHydroSoil": {
+  "alt": "Dense leafy crop growing under a tall glasshouse",
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   640,
+   1280,
+   1920
+  ],
+  "focus": "50% 60%",
+  "by": "Katrien Van Crombrugghe",
+  "source": "Unsplash",
+  "url": "https://unsplash.com/photos/mqJp2Bv6bkM"
+ },
+ "artStandards": {
+  "alt": "Market display of fresh vegetables seen from above",
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   640,
+   1280,
+   1600
+  ],
+  "focus": "50% 50%",
+  "by": "Vo Thuy Tien",
+  "source": "Pexels",
+  "url": "https://www.pexels.com/photo/4054850/"
+ },
+ "artDucks": {
+  "alt": "Young chicks gathered under a brooder lamp",
+  "w": 1600,
+  "h": 1067,
+  "widths": [
+   640,
+   1280,
+   1600
+  ],
+  "focus": "50% 60%",
+  "by": "Arthousestudio",
+  "source": "Pexels",
+  "url": "https://www.pexels.com/photo/4530413/"
+ },
+ "artSoil": {
+  "alt": "Hand lifting potatoes out of red soil",
+  "w": 1600,
+  "h": 2400,
+  "widths": [
+   640,
+   1280,
+   1600
+  ],
+  "focus": "50% 60%",
+  "by": "Markus Spiske",
+  "source": "Unsplash",
+  "url": "https://unsplash.com/photos/Nnoy-G7QVkY"
+ },
+ "artTrees": {
+  "alt": "Flowering climbers over a shaded garden walk",
+  "w": 1280,
+  "h": 1707,
+  "widths": [
+   640,
+   1280
+  ],
+  "focus": "50% 50%",
+  "by": "Victor Malyushev",
+  "source": "Unsplash",
+  "url": "https://unsplash.com/photos/w_N-XCjiM0o"
+ },
+ "artMicrogreens": {
+  "alt": "Seedlings in pots of dark compost, seen from above",
+  "w": 1600,
+  "h": 1067,
+  "widths": [
+   640,
+   1280,
+   1600
+  ],
+  "focus": "50% 50%",
+  "by": "Markus Spiske",
+  "source": "Unsplash",
+  "url": "https://unsplash.com/photos/4PG6wLlVag4"
+ },
+ "filmOne": {
+  "alt": "Long green crop rows under a wide sky",
+  "w": 2560,
+  "h": 1727,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ],
+  "focus": "50% 60%",
+  "by": "Jack Bain",
+  "source": "Unsplash",
+  "url": "https://unsplash.com/photos/mEgPe7RSBTc"
+ },
+ "filmTwo": {
+  "alt": "Maize field under a blue sky",
+  "w": 1920,
+  "h": 1920,
+  "widths": [
+   640,
+   1280,
+   1920
+  ],
+  "focus": "50% 70%",
+  "by": "Lukasz Szmigiel",
+  "source": "Unsplash",
+  "url": "https://unsplash.com/photos/gmsiVT5sfl0"
+ },
+ "filmThree": {
+  "alt": "Flower crop being irrigated",
+  "w": 1125,
+  "h": 750,
+  "widths": [
+   640,
+   1125
+  ],
+  "focus": "50% 50%",
+  "by": "Photo 2132250",
+  "source": "Pexels",
+  "url": "https://www.pexels.com/photo/2132250/"
+ },
+ "lettuce": {
+  "alt": "Heads of lettuce growing in a bed",
+  "w": 1280,
+  "h": 853,
+  "widths": [
+   640,
+   1280
+  ],
+  "focus": "50% 90%",
+  "by": "Wei",
+  "source": "Unsplash",
+  "url": "https://unsplash.com/photos/eoj6t-cMtNs"
+ },
+ "tomato": {
+  "alt": "Ripe tomatoes on the vine",
+  "w": 1280,
+  "h": 853,
+  "widths": [
+   640,
+   1280
+  ],
+  "focus": "50% 50%",
+  "by": "Tom Hermans",
+  "source": "Unsplash",
+  "url": "https://unsplash.com/photos/nM6qrtnVKn8"
+ },
+ "spinach": {
+  "alt": "Bed of dark leafy greens",
+  "w": 1280,
+  "h": 609,
+  "widths": [
+   640,
+   1280
+  ],
+  "focus": "50% 90%",
+  "by": "Photo 2749165",
+  "source": "Pexels",
+  "url": "https://www.pexels.com/photo/2749165/"
+ },
+ "microgreens": {
+  "alt": "Seedlings in rows of small cells",
+  "w": 1280,
+  "h": 960,
+  "widths": [
+   640,
+   1280
+  ],
+  "focus": "50% 90%",
+  "by": "Andrej Lisakov",
+  "source": "Unsplash",
+  "url": null
+ },
+ "cucumber": {
+  "alt": "Freshly picked cucumbers",
+  "w": 725,
+  "h": 876,
+  "widths": [
+   640,
+   725
+  ],
+  "focus": "50% 50%",
+  "by": "Vo Thuy Tien",
+  "source": "Pexels",
+  "url": "https://www.pexels.com/photo/4054850/"
+ },
+ "melon": {
+  "alt": "Pile of ripe melons",
+  "w": 1000,
+  "h": 531,
+  "widths": [
+   640,
+   1000
+  ],
+  "focus": "45% 50%"
+ },
+ "thai-basil": {
+  "alt": "Fresh Thai basil plant with purple stems and flower spikes growing in dark soil",
+  "w": 1280,
+  "h": 1600,
+  "widths": [
+   640,
+   1280
+  ],
+  "focus": "50% 50%"
+ },
+ "amaranthus": {
+  "alt": "Red and green amaranthus plants growing in rich farm soil",
+  "w": 1280,
+  "h": 1600,
+  "widths": [
+   640,
+   1280
+  ],
+  "focus": "50% 50%"
+ }
+}

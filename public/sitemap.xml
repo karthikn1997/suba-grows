@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://subagrows.com/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://subagrows.com/about</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://subagrows.com/consultancy</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://subagrows.com/book</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://subagrows.com/contact</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://subagrows.com/workshops</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://subagrows.com/crop-guides</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://subagrows.com/testimonials</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://subagrows.com/blog</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://subagrows.com/faqs</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://subagrows.com/privacy</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://subagrows.com/terms</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://subagrows.com/refund-policy</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+
+  <!-- Workshops -->
+  <url><loc>https://subagrows.com/workshops/hydroponics-fundamentals</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://subagrows.com/workshops/coconut-farming</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://subagrows.com/workshops/integrated-farming</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://subagrows.com/workshops/organic-certification</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://subagrows.com/workshops/microgreens-business</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://subagrows.com/workshops/polyhouse-subsidy</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+
+  <!-- Crop Guides -->
+  <url><loc>https://subagrows.com/crop-guides/lettuce</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://subagrows.com/crop-guides/tomato</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://subagrows.com/crop-guides/cucumber</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://subagrows.com/crop-guides/melon</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://subagrows.com/crop-guides/spinach</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://subagrows.com/crop-guides/thai-basil</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://subagrows.com/crop-guides/amaranthus</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://subagrows.com/crop-guides/microgreens</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+
+  <!-- Blog Articles -->
+  <url><loc>https://subagrows.com/blog/start-a-polyhouse-farm-tamil-nadu</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://subagrows.com/blog/hydroponics-vs-soil-farming</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://subagrows.com/blog/npop-pgs-globalgap</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://subagrows.com/blog/fish-poultry-ducks-water-reuse</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://subagrows.com/blog/soil-and-water-tests-first</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://subagrows.com/blog/trees-that-need-less-water</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://subagrows.com/blog/microgreens-costs-and-setup</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+</urlset>
