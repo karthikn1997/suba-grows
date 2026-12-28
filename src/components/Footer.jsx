@@ -1,7 +1,23 @@
 import { Link } from "react-router-dom";
-import { CONTACT } from "../config/contact";
+import { CONTACT, SOCIAL } from "../config/contact";
 import { messages } from "../utils/whatsapp";
 import WhatsAppButton from "./WhatsAppButton";
+
+const socialIcons = {
+  Instagram: (
+    <svg viewBox="0 0 24 24" className="size-4.5" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <rect x="2" y="2" width="20" height="20" rx="5" />
+      <circle cx="12" cy="12" r="4" />
+      <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+    </svg>
+  ),
+  YouTube: (
+    <svg viewBox="0 0 24 24" className="size-4.5" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M22.5 6.4a2.8 2.8 0 0 0-2-2C18.8 4 12 4 12 4s-6.8 0-8.5.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 1 12a29 29 0 0 0 .5 5.6 2.8 2.8 0 0 0 2 2C5.2 20 12 20 12 20s6.8 0 8.5-.4a2.8 2.8 0 0 0 2-2A29 29 0 0 0 23 12a29 29 0 0 0-.5-5.6Z" />
+      <path d="m10 15 5-3-5-3v6Z" fill="currentColor" stroke="none" />
+    </svg>
+  ),
+};
 
 const quick = [["Home", "/"], ["About Us", "/about"], ["Consultancy", "/consultancy"], ["Workshops & Classes", "/workshops"], ["Book a Consultation", "/book"]];
 const resources = [["Crop Guides", "/crop-guides"], ["Blogs & Articles", "/blog"], ["Testimonials", "/testimonials"], ["FAQs", "/faqs"]];
@@ -25,6 +41,22 @@ export default function Footer() {
           <img src={`${import.meta.env.BASE_URL}images/logo-footer.webp`} width="880" height="637" alt="Suba Grows" loading="lazy" className="logo-lit mb-3 h-auto w-32 sm:w-36 lg:mb-6 lg:w-48" />
           <p className="d3 font-display text-cream">Farming that pays.</p>
           <p className="mt-1.5 max-w-[38ch] leading-snug md:mt-3 md:leading-normal">End-to-End Agricultural Consultancy for Sustainable, Profitable &amp; Modern Farming.</p>
+          <ul className="mt-4 flex flex-wrap items-center gap-3 md:mt-5" aria-label="Social media">
+            {SOCIAL.filter((s) => s.url).map((s) => (
+              <li key={s.label}>
+                <a
+                  href={s.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`${s.label} (opens in a new tab)`}
+                  className="inline-flex items-center gap-2 rounded-[0_0.8rem_0_0.8rem] border border-cream/25 px-3.5 py-2 text-[0.8125rem] font-semibold text-cream transition-colors duration-300 hover:border-cream hover:bg-cream hover:text-forest"
+                >
+                  {socialIcons[s.label]}
+                  <span>{s.label}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
         </div>
         <Column title="Quick Links" links={quick} />
         <Column title="Resources" links={resources} />
