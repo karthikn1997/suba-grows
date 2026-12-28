@@ -18,7 +18,7 @@ export const CONTACT = {
 
 /** Paste the full profile URL to turn each name into a link. */
 export const SOCIAL = [
-  { label: "Instagram", url: null },
-  { label: "YouTube", url: null },
+  { label: "Instagram", url: "https://www.instagram.com/suba.grows" },
+  { label: "YouTube", url: "https://youtube.com/@subagrows" },
   { label: "LinkedIn", url: null },
 ];

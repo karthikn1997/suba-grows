@@ -1,6 +1,6 @@
 export const plans = [
-  { slug: "basic", name: "Basic Advisory", price: "₹1,500", duration: "30 minutes", mode: "Online",
-    includes: ["General guidance", "Crop and system selection", "Q&A session"] },
+  { slug: "basic", name: "Expert Consultation", price: "FREE", duration: "30 minutes", mode: "Online",
+    includes: ["Connect with our Lead Agronomist", "Get expert guidance", "Your farming journey starts with the right plan"] },
   { slug: "detailed", name: "Detailed Consultation", price: "Based on scope", duration: "60 minutes", mode: "Online or On-site", featured: true,
     includes: ["Farm design and planning", "Crop schedule", "Cost estimation", "Execution roadmap"] },
   { slug: "project", name: "Project Consultation", price: "Priced by project", duration: null, mode: "Online or On-site",

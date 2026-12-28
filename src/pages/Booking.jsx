@@ -29,12 +29,19 @@ function Plan({ plan }) {
 }
 
 export default function Booking() {
-  usePageMeta("Book a Consultation | Suba Grows", "Choose Basic Advisory at ₹1,500, a Detailed Consultation or a Project Consultation, and book on WhatsApp.");
+  usePageMeta("Book a Consultation | Suba Grows", "Book Your FREE 30-Minute Expert Consultation with SubaGrows! Connect with our Lead Agronomist and get expert guidance.");
   return (
     <main id="main">
       <section className="wrap top grid items-end gap-x-8 gap-y-4 md:grid-cols-12">
         <Lines as="h1" onLoad lines={["Book a", "Consultation"]} className="d1 text-forest md:col-span-7 lg:col-span-8" />
         <p className="lead max-w-[36ch] md:col-span-5 md:pb-1.5 lg:col-span-4">Choose a plan, fill in your details and book a session with our expert.</p>
+      </section>
+      <section className="wrap mt-7 md:mt-10">
+        <div className="leaf bg-sage/75 px-6 py-6 text-forest sm:px-9 sm:py-7">
+          <p className="d4 font-display leading-snug">🌱 Book Your FREE 30-Minute Expert Consultation with SubaGrows!</p>
+          <p className="mt-2 font-medium text-charcoal/90">Connect with our Lead Agronomist and get expert guidance.</p>
+          <p className="mt-1 font-semibold text-botanical">Your farming journey starts with the right plan!</p>
+        </div>
       </section>
       <section aria-label="Consultation plans" className="wrap mt-7 md:mt-10">
         {plans.map((p) => <Plan key={p.slug} plan={p} />)}
