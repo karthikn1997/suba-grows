@@ -225,7 +225,6 @@ function WorkshopList() {
 }
 
 function Agronomist() {
-  const marks = ["AC&RI, Madurai", "IIM Trichy", "Organic auditing", "Crop science", "WayCool", "Racost"];
   return (
     <section className="sec overflow-hidden bg-cream">
       <div className="wrap grid gap-6 md:grid-cols-12">
@@ -239,9 +238,6 @@ function Agronomist() {
           <Link to="/about#consultant" className="link mt-6 inline-block text-forest">See the full profile</Link>
         </div>
       </div>
-      <Stagger as="ul" className="wrap mt-10 grid gap-x-10 sm:grid-cols-2 md:mt-14 lg:grid-cols-3" gap={0.07}>
-        {marks.map((m) => <Item as="li" key={m} className="border-t border-forest/25 d3 py-4 font-display text-forest">{m}</Item>)}
-      </Stagger>
     </section>
   );
 }
